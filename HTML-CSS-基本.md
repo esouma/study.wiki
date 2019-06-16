@@ -1,2 +1,6 @@
 # flexbox
-!(file:///Applications/MAMP/htdocs/github/float_banner.svg)
+(従来) 
+`a {
+ float: left;
+ }`
+
