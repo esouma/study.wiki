@@ -1,3 +1,10 @@
+## BIOS
+
+Basic Input/Output System<br>
+
+
+
+
 ## SSH
 
 Secure Shell<br>
@@ -52,7 +59,7 @@ https://saruwakakun.com/it/web/cache#two3
 ログイン情報やサイトの機能を保存する仕組み。<br>
 個人情報も記録されるため、悪用されるリスクがある。<br>
 
-Cookie（クッキー）って何？ | それからデザイン スタッフブログ
+Cookie（クッキー）って何？ | それからデザイン スタッフブログ<br>
 https://sole-color-blog.com/blog/83/
 
 
@@ -66,6 +73,15 @@ https://sole-color-blog.com/blog/83/
 
 シンクライアント | IT用語辞典 | 大塚商会<br>
 https://www.otsuka-shokai.co.jp/words/thin-client.html
+
+## スタンドアローン
+
+システムが他のものに依存せず、単独で機能するもの。<br>
+PCやOSで使われる場合が多い。<br>
+例えば、ネットワーク接続をしていないPCが、その意味でスタンドアローンとよばれる。<br>
+また、起動後に他のプログラムを必要とせず単体で動作するOSもスタンドアローンである。<br>
+
+
 
 
 ## ローカル
