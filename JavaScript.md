@@ -1,7 +1,7 @@
 ## strメソッド
 
-`
-str = new String('ぶどう');
+
+`str = new String('ぶどう');
 c = str.split('/');
 document.write('charAt=',c,'<br>');
 
@@ -11,7 +11,7 @@ document.write('arr=', arr[0], '<br>');
 
 str = 'Peach';
 num = str.indexOf('う', 1);
-document.write(i, '回目=', arr[i], '<br>');
+document.write(i, '回目=', arr[i], '<br>');`
 
 
 
