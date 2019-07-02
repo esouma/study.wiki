@@ -21,5 +21,6 @@ https://www.otsuka-shokai.co.jp/words/thin-client.html
 ## ローカル
 
 自分のPC。
-ここにテスト環境を作って、本番環境と同じような動作をさせることができる　&harr; リモート
+ここにテスト環境を作って、本番環境と同じような動作をさせることができる<br>
+&harr; リモート
 
