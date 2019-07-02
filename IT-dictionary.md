@@ -47,6 +47,17 @@ https://www.otsuka-shokai.co.jp/words/intranet.html
 https://saruwakakun.com/it/web/cache#two3
 
 
+## クッキー
+
+ログイン情報やサイトの機能を保存する仕組み。<br>
+個人情報も記録されるため、悪用されるリスクがある。<br>
+
+Cookie（クッキー）って何？ | それからデザイン スタッフブログ
+https://sole-color-blog.com/blog/83/
+
+
+
+
 ## シンクライアント
 
 ファイルやソフトウェアなどを端末内に保存せず、NW経由でサーバに接続し、<br>
