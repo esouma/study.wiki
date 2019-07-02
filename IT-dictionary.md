@@ -9,6 +9,7 @@ SSHとは | クラウド・データセンター用語集／IDCフロンティ�
 https://www.idcf.jp/words/ssh.html
 
 
+
 ## シンクライアント
 
 ファイルやソフトウェアなどを端末内に保存せず、NW経由でサーバに接続し、<br>
@@ -17,6 +18,7 @@ https://www.idcf.jp/words/ssh.html
 
 シンクライアント | IT用語辞典 | 大塚商会<br>
 https://www.otsuka-shokai.co.jp/words/thin-client.html
+
 
 ## ローカル
 
