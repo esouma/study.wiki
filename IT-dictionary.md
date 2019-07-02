@@ -12,7 +12,7 @@ https://www.idcf.jp/words/ssh.html
 
 AとBを「つなぐもの」<br>
 ITでは主に、3つの意味として使われる。<br>
-インターフェースって何？ |【エン転職】 - エン・ジャパン
+インターフェースって何？ |【エン転職】 - エン・ジャパン<br>
 https://employment.en-japan.com/tenshoku-daijiten/14719/
 
 
