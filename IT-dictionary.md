@@ -12,8 +12,17 @@ https://www.idcf.jp/words/ssh.html
 
 AとBを「つなぐもの」<br>
 ITでは主に、3つの意味として使われる。<br>
+
 インターフェースって何？ |【エン転職】 - エン・ジャパン<br>
 https://employment.en-japan.com/tenshoku-daijiten/14719/
+
+## キャッシュ
+
+一度閲覧したページのデータを一時的に保存し、速く表示させる機能。<br>
+ただし、定期的に消しておかないと、デバイスの容量を食ってしまう。<br>
+
+キャッシュとは？IT初心者でも分かるように解説 - サルワカ<br>
+https://saruwakakun.com/it/web/cache#two3
 
 
 #### ハードウェアインターフェイス
