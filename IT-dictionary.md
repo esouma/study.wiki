@@ -8,6 +8,12 @@ AndroidやiOSにも実装されているプロトコル。
 SSHとは | クラウド・データセンター用語集／IDCフロンティア<br>
 https://www.idcf.jp/words/ssh.html
 
+## イントラネット
+
+企業や官公庁、学校などの内部ネットワーク。<br>
+
+イントラネット | IT用語辞典 | 大塚商会
+https://www.otsuka-shokai.co.jp/words/intranet.html
 
 
 ## シンクライアント
