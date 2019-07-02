@@ -10,8 +10,11 @@ https://www.idcf.jp/words/ssh.html
 
 ## インターフェイス
 
-AとBを「つなぐもの」
-ITでは主に、3つの意味として使われる。
+AとBを「つなぐもの」<br>
+ITでは主に、3つの意味として使われる。<br>
+インターフェースって何？ |【エン転職】 - エン・ジャパン
+https://employment.en-japan.com/tenshoku-daijiten/14719/
+
 
 #### ハードウェアインターフェイス
 
